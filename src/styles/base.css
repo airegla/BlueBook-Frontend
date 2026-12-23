@@ -1,0 +1,96 @@
+/* Nombre: base.css
+   Ruta: frontend/src/styles/base.css
+   Qué hace: reset mínimo, variables de diseño y estilos base de tipografía y elementos nativos. */
+
+:root {
+  --color-fondo: #f4f6f8;
+  --color-superficie: #ffffff;
+  --color-superficie-alt: #f8fafc;
+  --color-borde: #d9e2ec;
+  --color-borde-fuerte: #bcccdc;
+  --color-texto: #1f2933;
+  --color-texto-suave: #52606d;
+  --color-primario: #1f5f8b;
+  --color-primario-oscuro: #174a6d;
+  --color-peligro: #b42318;
+  --color-peligro-suave: #fdecea;
+  --color-ok: #16794c;
+  --color-ok-suave: #e6f5ee;
+  --color-aviso: #9a6700;
+  --color-aviso-suave: #fff6e0;
+  --color-info: #1d5fa8;
+  --color-info-suave: #e8f1fb;
+  --color-neutro: #52606d;
+  --color-neutro-suave: #eef2f6;
+  --radio: 6px;
+  --sombra: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --fuente: "Segoe UI", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente);
+  font-size: 14px;
+  line-height: 1.5;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 12px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+h2 {
+  font-size: 17px;
+}
+
+h3 {
+  font-size: 15px;
+  margin-top: 18px;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+a {
+  color: var(--color-primario);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primario);
+  outline-offset: 2px;
+}

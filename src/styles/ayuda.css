@@ -1,0 +1,261 @@
+/* Nombre: ayuda.css
+   Ruta: frontend/src/styles/ayuda.css
+   Qué hace: estilos de la página Ayuda (índice lateral, buscador, pasos, flujo, tablas y glosario). */
+
+.ayuda-intro {
+  max-width: 900px;
+  line-height: 1.55;
+  color: var(--color-texto-suave, #4b5b6a);
+  margin: 0 0 14px;
+}
+
+.ayuda-buscador {
+  margin-bottom: 16px;
+}
+
+.ayuda-buscador .campo {
+  max-width: 560px;
+  margin-bottom: 0;
+}
+
+.ayuda-buscador-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.ayuda-layout {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.ayuda-indice {
+  position: sticky;
+  top: 16px;
+  margin-bottom: 0;
+}
+
+.ayuda-indice h2 {
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.ayuda-indice-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ayuda-indice-lista a {
+  display: block;
+  padding: 6px 8px;
+  border-radius: var(--radio, 6px);
+  color: var(--color-texto, #22323f);
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.ayuda-indice-lista a:hover {
+  background: #eaf2f8;
+}
+
+.ayuda-indice-pie {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-borde, #d5dde5);
+}
+
+.ayuda-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.ayuda-seccion {
+  margin-bottom: 0;
+  scroll-margin-top: 16px;
+}
+
+.ayuda-seccion h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.ayuda-seccion h3 {
+  font-size: 13px;
+  margin: 0 0 6px;
+  color: var(--color-texto, #22323f);
+}
+
+.ayuda-seccion p {
+  margin: 0;
+  line-height: 1.55;
+  font-size: 13.5px;
+}
+
+.ayuda-bajada {
+  color: var(--color-texto-suave, #4b5b6a);
+  margin-bottom: 12px !important;
+}
+
+.ayuda-seccion-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-borde, #d5dde5);
+}
+
+.ayuda-bloque {
+  margin-top: 14px;
+}
+
+.ayuda-impacto {
+  border-left: 4px solid #2f6f9f;
+  background: #f2f7fb;
+  padding: 10px 12px;
+  border-radius: 4px;
+}
+
+.ayuda-pasos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ayuda-paso {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border: 1px solid var(--color-borde, #d5dde5);
+  border-radius: var(--radio, 8px);
+  padding: 10px 12px;
+  background: #fbfcfd;
+}
+
+.ayuda-paso-num {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #16324a;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.ayuda-paso-cuerpo {
+  min-width: 0;
+}
+
+.ayuda-paso-cuerpo h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.ayuda-paso-cuerpo p {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.ayuda-flujo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.ayuda-flujo-item {
+  border: 1px solid var(--color-borde, #d5dde5);
+  border-top: 3px solid #2f6f9f;
+  border-radius: var(--radio, 8px);
+  padding: 10px 12px;
+  background: #fbfcfd;
+}
+
+.ayuda-flujo-item h3 {
+  margin: 0 0 4px;
+  font-size: 13.5px;
+}
+
+.ayuda-flujo-item p {
+  font-size: 12.5px;
+  margin-bottom: 4px;
+}
+
+.ayuda-flujo-ruta {
+  font-family: var(--fuente-codigo, monospace);
+  color: var(--color-texto-suave, #4b5b6a);
+  font-size: 11.5px !important;
+}
+
+.ayuda-tabla-envoltura {
+  overflow-x: auto;
+}
+
+.ayuda-tabla td {
+  vertical-align: top;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.ayuda-tabla th {
+  white-space: nowrap;
+}
+
+.ayuda-notas {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.ayuda-notas li {
+  margin-bottom: 4px;
+}
+
+.ayuda-glosario {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.ayuda-glosario-item {
+  border: 1px solid var(--color-borde, #d5dde5);
+  border-radius: var(--radio, 6px);
+  padding: 8px 10px;
+  background: #fafcfd;
+}
+
+.ayuda-glosario-item dt {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.ayuda-glosario-item dd {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--color-texto-suave, #4b5b6a);
+}
+
+@media (max-width: 900px) {
+  .ayuda-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ayuda-indice {
+    position: static;
+  }
+}
